@@ -1,0 +1,14 @@
+{
+  "global": {
+    "title": "Next.js Internacionalización",
+    "description": "Next.js Internacionalización es un framework para construir aplicaciones web internacionalizadas."
+  },
+  "blog": {
+    "title": "Blog",
+    "description": "Blog es una sección de la aplicación que permite a los usuarios leer artículos sobre temas diversos."
+  },
+  "localeSwitcher": {
+    "label": "Cambiar idioma",
+    "locale": "{locale, select, en {English} es {Español} other {Unknown}}"
+  }
+}
